@@ -15,5 +15,5 @@ For this project, we have decided to use a stack with a ReactJS front-end and a 
 [Bootstrap Documentation](https://getbootstrap.com/docs/4.1/getting-started/introduction/) <br />
 [Vega Lite Documentation](https://vega.github.io/vega-lite/examples/) <br />
 
-4. For the back-end, we will utilize Flask
+4. For the back-end, we will utilize Flask <br />
 [Flask Documentation](https://flask.palletsprojects.com/en/2.2.x/#user-s-guide)
