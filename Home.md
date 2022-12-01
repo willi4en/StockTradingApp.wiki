@@ -3,7 +3,7 @@ Jordan Myers and Ethan Williams <br />
 Advised by Jillian Aurisano <br />
 
 # Table of Contents
-### [Project Abstract](https://github.com/willi4en/StockTradingApp/wiki/Project_Abstract)
+### [Project Abstract](https://github.com/willi4en/StockTradingApp/wiki/Project-Abstract)
 
 ### Project Description
 
