@@ -2,7 +2,7 @@
 Wall Street Bettors
 
 ### Team Members & Contact Info
-1. Jordan Myers, Computer Science
+1. Jordan Myers, Computer Science <br />
 myers3jr@mail.uc.edu
 2. Ethan Williams, Computer Science
 willi4en@mail.uc.edu
