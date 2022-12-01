@@ -17,8 +17,6 @@ After creating a list of tasks for this project, we then created a timeline for 
 
 **Timeline:**
 
----
-
 | Task                                                                              | Assignee                      | Start Date          | End Date            |
 | --------------------------------------------------------------------------------- | ----------------------------- | ------------------- | ------------------- |
 | Research and learn Flask and React                                                | Ethan Williams                | January 9th, 2023   | January 30th, 2023  |
@@ -34,8 +32,6 @@ After creating a list of tasks for this project, we then created a timeline for 
 | Final implementation / code clean-up                                              | Jordan Myers & Ethan Williams | April 3rd, 2023     | April 17th, 2023    |
 
 **Effort Matrix:**
-
----
 
 | Task                                                                              | Assignee                      | Effort (%) |
 | --------------------------------------------------------------------------------- | ----------------------------- | ---------- |
