@@ -1,6 +1,6 @@
 # Wall Street Bettors -- Fall 2022 Senior Design Project
-## Jordan Myers and Ethan Williams
-## Advised by Jillian Aurisano
+### Jordan Myers and Ethan Williams
+### Advised by Jillian Aurisano
 
 ## Table of Contents
 ### Project Description
