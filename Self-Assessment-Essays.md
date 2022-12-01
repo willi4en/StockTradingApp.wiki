@@ -1,6 +1,4 @@
 ## Jordan's Self Assessment Essay
-Individual Capstone Assessment
-Jordan Myers
 
 The senior design project is one of the most important and pivotal projects among all of the curriculum during undergraduate. One of the biggest reasons this project is so important in comparison to all of the other curriculum is its practical nature. While many other classes do teach important information many fail to introduce concepts and work that is directly related to the work force and life after graduation. The senior design project, however, does just that – it forces students to work on a full-scale project in a team environment, to go through the entire planning process, and to develop a product that is about as close to production ready as one might get working a full-time position as a software engineer. One of the other reasons this project is so important is it serves as a perfect resume builder. While some students may take some project-based classes towards their 4th or 5th years, many do not offer material that looks fantastic on a resume. It can also be hard for students to find the time or capacity to work on individual projects of this caliber on their own. The senior design project, however, gives students a fully fleshed out project to put on their resume – one that even includes the entire planning and architectural process.
 
