@@ -1,0 +1,1 @@
+For this project we have not incurred any budget. We believe that we will be able to utilize free options for the database and all the software we need to deploy and host the website, and therefore do not foresee any budget in the future. Should this change, we will update this page to reflect our new budget and will notify both our project advisor and professor.
