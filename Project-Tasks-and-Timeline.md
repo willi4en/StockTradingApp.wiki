@@ -31,6 +31,8 @@ After creating a list of tasks for this project, we then created a timeline for 
 | Create backend to implement automated trading                                     | Ethan Williams                | March 6th, 2023     | April 3rd, 2023     |
 | Final implementation / code clean-up                                              | Jordan Myers & Ethan Williams | April 3rd, 2023     | April 17th, 2023    |
 
+<br />
+
 **Effort Matrix:**
 
 | Task                                                                              | Assignee                      | Effort (%) |
