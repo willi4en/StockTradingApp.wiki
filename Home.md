@@ -5,20 +5,20 @@ Advised by Jillian Aurisano <br />
 # Table of Contents
 ### [Project Abstract](https://github.com/willi4en/StockTradingApp/wiki/Project-Abstract)
 
-### [Project Description](https://github.com/willi4en/StockTradingApp/Project-Description)
+### [Project Description](https://github.com/willi4en/StockTradingApp/wiki/Project-Description)
 
-### [User Stories and Design Diagrams](https://github.com/willi4en/StockTradingApp/User-Stories-and-Design-Diagrams)
+### [User Stories and Design Diagrams](https://github.com/willi4en/StockTradingApp/wiki/User-Stories-and-Design-Diagrams)
 
-### [Project Tasks and Timeline](https://github.com/willi4en/StockTradingApp/Project-Tasks-and-Timeline)
+### [Project Tasks and Timeline](https://github.com/willi4en/StockTradingApp/wiki/Project-Tasks-and-Timeline)
 
-### [ABET Concerns Essay](https://github.com/willi4en/StockTradingApp/ABET-Concerns-Essay)
+### [ABET Concerns Essay](https://github.com/willi4en/StockTradingApp/wiki/ABET-Concerns-Essay)
 
-### [PPT Slideshow](https://github.com/willi4en/StockTradingApp/PPT-Slideshow)
+### [PPT Slideshow](https://github.com/willi4en/StockTradingApp/wiki/PPT-Slideshow)
 
-### [Self-Assessment Essays](https://github.com/willi4en/StockTradingApp/Self-Assessment-Essays)
+### [Self-Assessment Essays](https://github.com/willi4en/StockTradingApp/wiki/Self-Assessment-Essays)
 
-### [Professional Biographies](https://github.com/willi4en/StockTradingApp/Professional-Biographies)
+### [Professional Biographies](https://github.com/willi4en/StockTradingApp/wiki/Professional-Biographies)
 
-### [Budget](https://github.com/willi4en/StockTradingApp/Budget)
+### [Budget](https://github.com/willi4en/StockTradingApp/wiki/Budget)
 
-### [Appendix](https://github.com/willi4en/StockTradingApp/Appendix)
+### [Appendix](https://github.com/willi4en/StockTradingApp/wiki/Appendix)
