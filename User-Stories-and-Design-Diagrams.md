@@ -10,5 +10,19 @@ Below is a list of some of the user stories we generated for this project
 ### Design Diagrams
 Below are our three design diagrams, each of which has a brief description <br />
 
-Design Diagram Key
-![image](https://user-images.githubusercontent.com/71737086/205111348-cc941072-999f-449e-824d-c03335b3c934.png)
+Design Diagram Key <br />
+![image](https://user-images.githubusercontent.com/71737086/205111348-cc941072-999f-449e-824d-c03335b3c934.png) <br />
+
+Design Diagram 1 <br />
+![image](https://user-images.githubusercontent.com/71737086/205111571-cf9231b4-9439-447f-87b6-7e83ff9292f5.png) <br />
+
+Design Diagram 2 <br />
+![image](https://user-images.githubusercontent.com/71737086/205111638-24d43b5a-b9ad-4a8b-a266-6b3da64881f0.png) <br />
+
+Design Diagram 3 <br />
+![image](https://user-images.githubusercontent.com/71737086/205111706-d0504429-204f-439a-af01-d19113942a84.png) <br />
+
+
+
+
+
