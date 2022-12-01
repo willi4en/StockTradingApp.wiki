@@ -3,6 +3,8 @@ Jordan Myers and Ethan Williams <br />
 Advised by Jillian Aurisano <br />
 
 # Table of Contents
+### Project Abstract
+
 ### Project Description
 
 ### User Stories and Design Diagrams
