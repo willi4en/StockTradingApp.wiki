@@ -16,7 +16,7 @@ For this project, we have decided to use a stack with a ReactJS front-end and a 
 [Vega Lite Documentation](https://vega.github.io/vega-lite/examples/) <br />
 
 4. For the back-end, we utilized Flask <br />
-[Flask Documentation](https://flask.palletsprojects.com/en/2.2.x/#user-s-guide)
+[Flask Documentation](https://flask.palletsprojects.com/en/2.2.x/#user-s-guide)<br />
 
 5. For our stock history data we used <br />
 [FinnHub Documentation](https://finnhub.io/docs/api)
