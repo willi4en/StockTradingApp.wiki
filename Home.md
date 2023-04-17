@@ -15,7 +15,9 @@ Advised by Jillian Aurisano <br />
 
 ### [PPT Slideshow](https://github.com/willi4en/StockTradingApp/wiki/PPT-Slideshow)
 
-### [Self-Assessment Essays](https://github.com/willi4en/StockTradingApp/wiki/Self-Assessment-Essays)
+### [Initial Self-Assessment Essays](https://github.com/willi4en/StockTradingApp/wiki/Self-Assessment-Essays)
+
+### [Final Self-Assessment Essays](https://github.com/willi4en/StockTradingApp/wiki/Final-Self-Assessments#ethan-williams)
 
 ### [Professional Biographies](https://github.com/willi4en/StockTradingApp/wiki/Professional-Biographies)
 
